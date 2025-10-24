@@ -1,0 +1,18 @@
+# Mail Sender v2 - Python Dependencies
+
+# Core Python packages (built-in, no installation needed)
+# tkinter - GUI framework (built-in)
+# sqlite3 - Database (built-in)
+# smtplib - SMTP client (built-in)
+# email - Email handling (built-in)
+# imaplib - IMAP client (built-in)
+# time - Time utilities (built-in)
+# os - Operating system interface (built-in)
+
+# External packages
+pandas>=1.5.0  # For Excel export functionality
+openpyxl>=3.0.0  # Excel file support for pandas
+
+# Optional packages for enhanced functionality
+# xlsxwriter>=3.0.0  # Alternative Excel writer
+# python-dotenv>=0.19.0  # Environment variables (if needed)
